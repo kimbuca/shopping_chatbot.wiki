@@ -1,9 +1,9 @@
-## How we aproach to ebay API
+# How we aproach to ebay API
 We use the npm module 'ebay-api' for node js. It aims to support ebay's trading, finding, shopping and merchandising characteristics.
 
 more info in: https://www.npmjs.com/package/ebay-api
 
-## Usage
+# Usage
 
 npm install ebay-api
 var ebay = require('ebay-api');
